@@ -69,6 +69,7 @@ Full-stack developer e fundador da **DeiviTech**. Construo soluções web, autom
 
 | Projeto | Descrição | Stack | Links |
 |:---|:---|:---|:---|
+| **OpenBot Android Server** | Host do OpenBot em **modo servidor headless** no Android (Bun + WebRTC, sem renderer), com painel no KernelSU Next, imagem Docker/Podman e Termux sem root. | Bun, Shell, WebRTC, Docker | [🌐 Demo](https://deivisan.github.io/openbot-android-server/) · [📁 Code](https://github.com/Deivisan/openbot-android-server) |
 | **FreelancerDeiviTech** | Loja digital com calculadora de preços, 6 categorias e integração WhatsApp. | HTML5, Tailwind, JS | [🌐 Demo](https://deivisan.github.io/FreelancerDeiviTech/) · [📁 Code](https://github.com/Deivisan/FreelancerDeiviTech) |
 | **Experimentos** | IA para geração de ideias com análise de mercado. Interface 3D, Lighthouse 95+. | JS, Three.js, Gemini | [🌐 Demo](https://deivisan.github.io/Experimentos/DT%7EIdealizador.html) · [📁 Code](https://github.com/deivisan/Experimentos) |
 | **Eventos-FSA** | Plataforma de eventos para Feira de Santana/BA. 5 visões, backend integrado, Docker. | JS, Docker, Node.js | [🌐 Demo](https://deivisan.github.io/Eventos-FSA/) · [📁 Code](https://github.com/Deivisan/Eventos-FSA) |
