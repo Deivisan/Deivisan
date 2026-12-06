@@ -220,7 +220,6 @@
 
 ### **APIs/Integrações:**
 
-- Google AI Studio: `AIzaSyAIUt2JDq3Ocunp3kpD-VfSW_INXBl66HU`
 - WhatsApp: `5575981231019`
 - Chart.js: Performance charts
 
